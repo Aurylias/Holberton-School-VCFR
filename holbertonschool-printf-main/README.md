@@ -54,3 +54,46 @@ To compile the `_printf` engine with a main test file (e.g., `main.c`), run:
 ```bash
 gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o printf_test
 ```
+
+Example `main.c`:
+
+```c
+#include "main.h"
+
+int main(void)
+{
+	int len;
+
+	len = _printf("Hello %s, you are %d%% ready!\n", "Holberton", 100);
+	_printf("Printed %i characters\n", len);
+	return (0);
+}
+```
+
+---
+
+## ⚙️ How it works
+
+1. `_printf` walks through the format string character by character.
+2. Ordinary characters are written to `stdout` with `write`.
+3. When a `%` is found, `get_specifier` looks up the next character in a table of `spec_t` structures (`{"c", print_char}`, `{"s", print_string}`...) and returns a pointer to the matching function.
+4. That function reads its argument from the `va_list` with `va_arg`, prints it, and returns the number of characters printed.
+5. Unknown specifiers are printed as-is. A lone `%` at the end of the string returns `-1`, like a `NULL` format.
+
+**Return value:** the number of characters printed, or `-1` on error.
+
+## 🔍 Code review and known limitations
+
+After the project, the code was reviewed with an AI assistant and the findings were evaluated critically. Main points:
+
+* `va_list` is passed **by value** to the handlers: it works on the tested platform but is not guaranteed by the C standard (passing a pointer would be portable).
+* Negating `INT_MIN` in the integer conversion is undefined behaviour.
+* One `write` system call per character: simple, but slow for long outputs (a buffer would be better).
+* `print_int.c` and `print_dec.c` are identical, and `get_specifier` is called twice per conversion.
+
+The full write-up is in [holbertonschool-printf_review](../holbertonschool-printf_review-main/Reflective_Technical_Blog_Post.md).
+
+## 👥 Authors
+
+* Bryce Vermorel - [@Aurylias](https://github.com/Aurylias)
+<!-- TODO: add your teammate's name and GitHub link here -->

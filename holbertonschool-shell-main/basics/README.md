@@ -1,28 +1,42 @@
-All my work for the Shell basics :
+# Shell - Basics
 
-0-current_working_directory -> Show the current working directory.
+Navigating the file system and managing files from the command line.
 
-1-listit -> List all files and directories in the current working directory.
+## Learning objectives
 
-2-bring_me_home -> Return in the home directory.
+- Moving around with `cd`, `pwd`, `ls`
+- Creating, moving, copying and deleting files and directories
+- Wildcards and symbolic links
+- Identifying a file type with `file`
 
-3-listfiles -> List in long format all files and directories in the current working directory.
+## Requirements
 
-4-listmorefiles -> List in long format all files and directories (even hidden ones) in the current working directory.
+- Ubuntu 20.04 LTS
+- Every script starts with `#!/bin/bash` and is a single command line
 
-5-listfilesdigitonly -> List in long format and with digit, all files and directories (even hidden ones) in the current working directory.
+## Files
 
-6-firstdirectory -> Create a directory in /tmp/my_first_directory.
+| File | Description |
+| --- | --- |
+| `0-current_working_directory` | Prints the absolute path of the current directory |
+| `1-listit` | Lists the current directory |
+| `2-bring_me_home` | Goes to the home directory |
+| `3-listfiles` | Lists the current directory in long format |
+| `4-listmorefiles` | Same, including hidden files |
+| `5-listfilesdigitonly` | Same, with numeric user and group IDs |
+| `6-firstdirectory` | Creates `/tmp/my_first_directory` |
+| `7-movethatfile` | Moves `/tmp/betty` into `/tmp/my_first_directory` |
+| `8-firstdelete` | Deletes `/tmp/my_first_directory/betty` |
+| `9-firstdirdeletion` | Deletes `/tmp/my_first_directory` |
+| `10-back` | Goes back to the previous directory |
+| `11-lists` | Lists the current, parent and `/boot` directories |
+| `12-file_type` | Prints the type of `/tmp/iamafile` |
+| `13-symbolic_link` | Creates a symbolic link `__ls__` to `/bin/ls` |
+| `14-copy_html` | Copies the HTML files to the parent directory |
+| `15-lets_move` | Moves files starting with an uppercase letter to `/tmp/u` |
+| `16-clean_emacs` | Deletes Emacs backup files (`*~`) |
+| `17-tree` | Creates `welcome/to/school` in one command |
 
-7-movethatfile -> Move the "betty" file in /tmp to the "my_first_directory" directory, also in /tmp.
+---
 
-8-firstdelete -> Remove the "betty" file from the "my_first_directory" in the /tmp.
-
-9-firstdirdeletion -> Remove the "my_first_directory" and all it's files and subdirectories from /tmp.
-
-10-back -> Change the current working directory to it's parent.
-
-11-lists -> List in long format all files and directories (even hidden ones) in the current working directory, it's parent and even those in the /boot.
-
-12-file_type -> Print in the terminal the type of "iamafile".
-
+Part of [holbertonschool-shell](../) - Holberton School curriculum.

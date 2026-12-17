@@ -1,15 +1,33 @@
-print_list_interger - Print all element of a list
+# Python - Core data structures
 
-element_at - Print an element of a list with the given index
+Working with lists, tuples, sets, dictionaries and matrices.
 
-replace_in_list - Replaces an element of a list at a specific position
+## Learning objectives
 
-print_matrix_integer - Print a matrix in a table format
+- Lists and their methods, indexing and slicing
+- Tuples and sequence unpacking
+- Sets and set operations
+- Dictionaries: adding, updating, finding the max value
 
-add_tuple - Adds two tuple together
+## Requirements
 
-common_elements - Returns a set of common elements in two set
+- Ubuntu 20.04 LTS
+- Interpreted with `python3`
+- Code written to the [pycodestyle](https://pypi.org/project/pycodestyle/) (PEP 8) style
 
-update_dictionary - Replaces or adds a keu/value pair in a dictionary
+## Files
 
-best_score - Returns the key with the biggest value
+| File | Description |
+| --- | --- |
+| `print_list_integer.py` | `print_list_integer` - prints all integers of a list |
+| `element_at.py` | `element_at` - returns an element by index (or `None`) |
+| `replace_in_list.py` | `replace_in_list` - replaces an element at a given index |
+| `print_matrix_integer.py` | `print_matrix_integer` - prints a matrix of integers |
+| `add_tuple.py` | `add_tuple` - adds two tuples element-wise |
+| `common_elements.py` | `common_elements` - set of common elements of two sets |
+| `update_dictionary.py` | `update_dictionary` - adds or replaces a key/value pair |
+| `best_score.py` | `best_score` - key with the biggest value |
+
+---
+
+Part of [holbertonschool-core-engineering](../) - Holberton School curriculum.

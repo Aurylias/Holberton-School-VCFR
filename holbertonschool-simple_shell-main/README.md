@@ -113,6 +113,15 @@ The prompt only shows up in interactive mode. On end of file (`Ctrl+D`), the she
 | `create_child.c` | Creates a child process and executes the command with `execve` |
 | `free_argv.c` | Frees the array of arguments |
 | `built-in.c` | Implementation of the built-in commands (`exit`, `env`) |
+| `man_1_simple_shell` | Manual page of the shell |
+| `flowchart.png` | Initial flowchart of the program |
+| `AUTHORS` | List of contributors |
+
+## Manual page
+
+```
+man ./man_1_simple_shell
+```
 
 ## How it works
 
@@ -132,4 +141,7 @@ The shell does not implement its own environment. It only reads the environment 
 
 ## Authors
 
-Project developed by Jean de Foucault-Lebel and Bryce Vermorel as part of the Holberton program.
+Project developed as part of the Holberton School program by:
+
+- Jean de Foucault-Lebel
+- Bryce Vermorel - [@Aurylias](https://github.com/Aurylias)

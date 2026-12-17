@@ -1,11 +1,30 @@
-positive_or_negative - Assigns a random integer to a variable and print if it's positive, negative or zero.
+# Python - Control flow
 
-last_digit - Assigns a random number to a variable and print it's last digit and if it's greater than 5, lesser than 6 and not zero.
+Conditions and loops in Python, with formatted output.
 
-print_alphabt - Print the lowercase alphabet except for q and e
+## Learning objectives
 
-print_hexa - Print numbers from 0 to 98 in decimal and hexadecimal
+- `if` / `elif` / `else`
+- `for` loops with `range`
+- Format specifiers (`{:02d}`, `{:#x}`)
 
-print_comb2 - Print numbers from 0 to 99 formatted as two digits numbers separated by comma and space
+## Requirements
 
-print_comb3 - Print all unique combinations of two digits from 0 to 99
+- Ubuntu 20.04 LTS
+- Interpreted with `python3`
+- Code written to the [pycodestyle](https://pypi.org/project/pycodestyle/) (PEP 8) style
+
+## Files
+
+| File | Description |
+| --- | --- |
+| `positive_or_negative.py` | Prints whether a random number is positive, negative or zero |
+| `last_digit.py` | Prints the last digit of a random number and compares it to 5 and 0 |
+| `print_alphabt.py` | Prints the alphabet without `e` and `q` |
+| `print_hexa.py` | Prints numbers 0 to 98 in decimal and hexadecimal |
+| `print_comb2.py` | Prints numbers 00 to 99 separated by `, ` |
+| `print_comb3.py` | Prints all different combinations of two digits |
+
+---
+
+Part of [holbertonschool-core-engineering](../) - Holberton School curriculum.

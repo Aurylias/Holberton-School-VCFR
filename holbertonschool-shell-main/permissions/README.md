@@ -1,35 +1,40 @@
-All my work for the Shell permissions :
+# Shell - Permissions
 
-0-iam_betty -> Change the current user to "betty".
+Users, groups and file permissions on Linux.
 
-1-who_am_i -> Show in the terminal the current user.
+## Learning objectives
 
-2-groups -> Show all the groups the current user is part of.
+- Reading and changing permissions with `chmod` (symbolic and octal)
+- Changing owner and group with `chown` / `chgrp`
+- Switching user (`su`), listing groups (`groups`, `whoami`)
 
-3-new_owner -> Change the owner of the hello file to "betty".
+## Requirements
 
-4-empty -> Create a empty file named "hello".
+- Ubuntu 20.04 LTS
+- Every script starts with `#!/bin/bash` and is a single command line
 
-5-execute -> Give the owner the permission to execute the "hello" file.
+## Files
 
-6-multiple_permissions -> Change the permissions of the "hello" file so the owner have all of them, the group can read and execute it, and other users can read it.
+| File | Description |
+| --- | --- |
+| `0-iam_betty` | Switches the current user to `betty` |
+| `1-who_am_i` | Prints the current user |
+| `2-groups` | Prints the groups of the current user |
+| `3-new_owner` | Makes `betty` the owner of `hello` |
+| `4-empty` | Creates an empty file `hello` |
+| `5-execute` | Adds execute permission for the owner |
+| `6-multiple_permissions` | Sets `rwxr-xr--` on `hello` |
+| `7-everybody` | Adds execute permission for everybody |
+| `8-James_Bond` | Sets `007` on `hello` |
+| `9-John_Doe` | Sets `753` on `hello` |
+| `10-mirror_permissions` | Copies the permissions of `olleh` to `hello` |
+| `11-directories_permissions` | Adds execute permission to all subdirectories for everybody |
+| `12-directory_permissions` | Creates `my_dir` with permissions `751` |
+| `13-change_group` | Changes the group of `hello` to `school` |
+| `14-change_owner_and_group` | Sets owner `vincent` and group `staff` on every file |
+| `15-symbolic_link_permissions` | Same on the symbolic link `_hello` itself |
+| `16-if_only` | Changes the owner of `hello` to `vincent` only if it is owned by `guillaume` |
 
-7-everybody -> Give to all user the permission to execute the "hello" file.
+---
 
-8-James_Bond -> Remove all permissions to the owner and the group but give all of them to other users for the "hello" file.
-
-9-John_Doe -> Give the owner all permissions, the permissions to read and execute for the group, and write and execute permissions for all other users, for the "hello" file.
-
-10-mirror_permission -> Set the permissions of "olleh" the same of the "hello" file.
-
-11-directories_permissions -> Give to all users the permission to execute, from the current directory to all subdirectories.
-
-12-directory_permissions -> Create a directory named "my_dir" with all permissions for the owner, read and execute permissions for the group and only execution for all other users.
-
-13-change_group -> Change the group of the "hello" file to "school".
-
-14-change_owner_and_group -> Change the owner to "vincent" and the group to "staff" for all files and directories from the current working directoy.
-
-15-symbolic_link_permissions -> Change the owner to "vincent" and the group to "staff" for the "_hello" file, which is a symbolic link.
-
-16-if_only -> Change to owner of the "hello" file to "vincent" only if the current owner of the "hello" file is "guillaume". 
+Part of [holbertonschool-shell](../) - Holberton School curriculum.
